@@ -28,8 +28,10 @@ In a run, choose **Mazo de bloques** to use the custom deck.
 
 Version 0.5.0 is the first public release. In-game compatibility has not yet been confirmed on current versions of Balatro and Steamodded. Please report issues with the version numbers and error log.
 
-## License
+## Permission for the Balatro Mod Index
 
-No redistribution license has been added yet. Please contact the author before reusing or redistributing this mod.
+I, **balatrero**, grant the Balatro Mod Index and its Balatro Mod Manager permission to list and distribute the official, unmodified Blockatro 0.5.0 release ZIP at the download link below, solely so players can download and install it. This permission does not authorize modifications or distribution of altered or derivative versions. All other rights are reserved.
+
+[Download Blockatro 0.5.0](https://github.com/balatrero/Blockatro/releases/download/v0.5.0/Blockatro.zip)
 
 Blockatro is a fan-made mod and is not affiliated with or endorsed by Mojang or the creators of Balatro.
