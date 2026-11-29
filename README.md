@@ -2,6 +2,8 @@
 
 A Balatro mod by **balatrero** with a Minecraft-inspired main menu, two custom decks, and ten new Jokers.
 
+**AI-generated asset disclosure:** The main-menu background uses artwork generated with GPT Image 2.6.
+
 ## Latest release
 
 **Version 0.6.6** adds five Jokers and a new deck that combines the Block Deck with Green Deck rewards while keeping interest.
@@ -45,5 +47,3 @@ In-game compatibility has not been confirmed on all Balatro and Steamodded versi
 I, **balatrero**, grant the Balatro Mod Index and its Balatro Mod Manager permission to list and distribute the official, unmodified Blockatro 0.5.0 release ZIP at the download link below, solely so players can download and install it. This permission applies only to version 0.5.0 and does not authorize modifications or distribution of altered or derivative versions. All other rights are reserved.
 
 [Download Blockatro 0.5.0](https://github.com/balatrero/Blockatro/releases/download/v0.5.0/Blockatro.zip)
-
-Blockatro is a fan-made mod and is not affiliated with or endorsed by Mojang or the creators of Balatro.
