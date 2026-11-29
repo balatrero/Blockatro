@@ -1,16 +1,23 @@
 # Blockatro
 
+
 A Balatro mod by **balatrero** with a Minecraft-inspired main menu, two custom decks, and ten new Jokers.
+
 
 **AI-generated asset disclosure:** The main-menu background uses artwork generated with GPT Image 2.6.
 
+
 ## Latest release
 
-**Version 0.6.6** adds five Jokers and a new deck that combines the Block Deck with Green Deck rewards while keeping interest.
 
-[Download Blockatro 0.6.6](https://github.com/balatrero/Blockatro/releases/download/v0.6.6/Blockatro.zip)
+**Version 0.6.7** fixes a selling issue that could make Jokers and consumables unsellable.
+
+
+[Download Blockatro 0.6.7](https://github.com/balatrero/Blockatro/releases/download/v0.6.7/Blockatro.zip)
+
 
 ## Features
+
 
 - **Block Deck:** every Jack, Queen, or King played permanently adds 5 base chips to every poker hand type.
 - **Green Block Deck:** combines the Block Deck effect with $2 per remaining hand and $1 per remaining discard at the end of each round. Interest is kept.
@@ -26,24 +33,34 @@ A Balatro mod by **balatrero** with a Minecraft-inspired main menu, two custom d
 - **El Amuleto (Common):** copies the Joker to its right and activates that effect two additional times.
 - The ten added Jokers have 50% more shop weight than standard-weight Jokers and are unlocked from the start.
 
+
 ## Requirements
+
 
 - Balatro for PC
 - Lovely
 - Steamodded (minimum version is listed in manifest.json)
 
+
 ## Installation
+
 
 Extract the Blockatro folder directly into Balatro's Mods folder. It should contain manifest.json, main.lua, assets, and lovely.
 
+
 In a run, choose **Mazo de bloques** or **Mazo de bloques verdes** to use a custom deck.
+
 
 ## Compatibility
 
+
 In-game compatibility has not been confirmed on all Balatro and Steamodded versions. When reporting an issue, include the game version, mod version, and error log.
+
 
 ## Permission for the Balatro Mod Index
 
+
 I, **balatrero**, grant the Balatro Mod Index and its Balatro Mod Manager permission to list and distribute the official, unmodified Blockatro 0.5.0 release ZIP at the download link below, solely so players can download and install it. This permission applies only to version 0.5.0 and does not authorize modifications or distribution of altered or derivative versions. All other rights are reserved.
+
 
 [Download Blockatro 0.5.0](https://github.com/balatrero/Blockatro/releases/download/v0.5.0/Blockatro.zip)
