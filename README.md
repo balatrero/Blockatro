@@ -10,7 +10,7 @@ A Balatro mod by **balatrero** with a Minecraft-inspired main menu, three custom
 ## Latest release
 
 
-**Version 0.6.8** adds a Green Block Deck option without interest earnings.
+**Version 0.6.8** adds a version of the original Green Deck that keeps interest earnings.
 
 
 [Download Blockatro 0.6.8](https://github.com/balatrero/Blockatro/releases/download/v0.6.8/Blockatro.zip)
@@ -20,8 +20,8 @@ A Balatro mod by **balatrero** with a Minecraft-inspired main menu, three custom
 
 
 - **Block Deck:** every Jack, Queen, or King played permanently adds 5 base chips to every poker hand type.
-- **Green Block Deck (with interest):** combines the Block Deck effect with $2 per remaining hand and $1 per remaining discard at the end of each round.
-- **Green Block Deck (without interest):** has the same effects, but earns no interest.
+- **Green Block Deck:** combines the Block Deck effect with $2 per remaining hand and $1 per remaining discard at the end of each round. Interest is kept.
+- **Green Deck with interest:** keeps the original Green Deck effect of $1 per remaining hand and discard, while also earning interest. The original Green Deck remains available without interest.
 - **El Archivista (Common):** discarded cards leave a copy in your deck; at the end of the round, a random copy receives an enhancement.
 - **La Brújula (Common):** when a Flush is played, gain 30 chips for each played card outside that Flush.
 - **El Espejo (Uncommon):** copies the Joker to its left during the first hand of each round.
@@ -49,7 +49,7 @@ A Balatro mod by **balatrero** with a Minecraft-inspired main menu, three custom
 Extract the Blockatro folder directly into Balatro's Mods folder. It should contain manifest.json, main.lua, assets, and lovely.
 
 
-In a run, choose **Mazo de bloques**, **Mazo de bloques verdes (con intereses)**, or **Mazo de bloques verdes (sin intereses)** to use a custom deck.
+In a run, choose **Mazo de bloques**, **Mazo de bloques verdes**, or **Mazo verde (con intereses)** to use a custom deck.
 
 
 ## Compatibility
