@@ -1,7 +1,7 @@
 # Blockatro
 
 
-A Balatro mod by **balatrero** with a Minecraft-inspired main menu, two custom decks, and ten new Jokers.
+A Balatro mod by **balatrero** with a Minecraft-inspired main menu, three custom decks, and ten new Jokers.
 
 
 **AI-generated asset disclosure:** The main-menu background uses artwork generated with GPT Image 2.6.
@@ -10,17 +10,18 @@ A Balatro mod by **balatrero** with a Minecraft-inspired main menu, two custom d
 ## Latest release
 
 
-**Version 0.6.7** fixes a selling issue that could make Jokers and consumables unsellable.
+**Version 0.6.8** adds a Green Block Deck option without interest earnings.
 
 
-[Download Blockatro 0.6.7](https://github.com/balatrero/Blockatro/releases/download/v0.6.7/Blockatro.zip)
+[Download Blockatro 0.6.8](https://github.com/balatrero/Blockatro/releases/download/v0.6.8/Blockatro.zip)
 
 
 ## Features
 
 
 - **Block Deck:** every Jack, Queen, or King played permanently adds 5 base chips to every poker hand type.
-- **Green Block Deck:** combines the Block Deck effect with $2 per remaining hand and $1 per remaining discard at the end of each round. Interest is kept.
+- **Green Block Deck (with interest):** combines the Block Deck effect with $2 per remaining hand and $1 per remaining discard at the end of each round.
+- **Green Block Deck (without interest):** has the same effects, but earns no interest.
 - **El Archivista (Common):** discarded cards leave a copy in your deck; at the end of the round, a random copy receives an enhancement.
 - **La Brújula (Common):** when a Flush is played, gain 30 chips for each played card outside that Flush.
 - **El Espejo (Uncommon):** copies the Joker to its left during the first hand of each round.
@@ -48,7 +49,7 @@ A Balatro mod by **balatrero** with a Minecraft-inspired main menu, two custom d
 Extract the Blockatro folder directly into Balatro's Mods folder. It should contain manifest.json, main.lua, assets, and lovely.
 
 
-In a run, choose **Mazo de bloques** or **Mazo de bloques verdes** to use a custom deck.
+In a run, choose **Mazo de bloques**, **Mazo de bloques verdes (con intereses)**, or **Mazo de bloques verdes (sin intereses)** to use a custom deck.
 
 
 ## Compatibility
